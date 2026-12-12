@@ -56,7 +56,7 @@ Issues and pull requests are welcome. Please add before/after examples when prop
 
 ## Contributors
 - GarvChopra
-- Shashwat Shukla(https://github.com/shoyo-shashwat)
+- Shashwat Shukla (https://github.com/shoyo-shashwat)
 
 ## License
 MIT. See [LICENSE](LICENSE).
