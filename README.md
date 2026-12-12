@@ -1,6 +1,6 @@
 # Cinematic Launch Edit
 
-An agent skill that turns an existing product demo recording into a polished, cinematic launch video using [Remotion](https://www.remotion.dev/).
+An agent skill that turns an existing product demo recording into a polished, cinematic launch video using [Remotion](https://www.remotion.dev/)
 
 It adds smart zooms, click ripples, explanatory motion graphics, an intro and outro, and an original generated music bed, while keeping your original footage and narration completely intact.
 
