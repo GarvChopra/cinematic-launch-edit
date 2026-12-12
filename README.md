@@ -55,8 +55,8 @@ examples/     sample edit-config.ts and before/after clips
 Issues and pull requests are welcome. Please add before/after examples when proposing new effects.
 
 ## Contributors
-- GarvChopra
-- Shashwat Shukla (https://github.com/shoyo-shashwat)
+- [GarvChopra](https://github.com/GarvChopra)
+- [Shashwat Shukla](https://github.com/shoyo-shashwat)
 
 ## License
 MIT. See [LICENSE](LICENSE).
