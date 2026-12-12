@@ -59,4 +59,4 @@ Issues and pull requests are welcome. Please add before/after examples when prop
 - [Shashwat Shukla](https://github.com/shoyo-shashwat)
 
 ## License
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE) .
